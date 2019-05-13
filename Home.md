@@ -1,1 +1,1 @@
-Wiki Start
+This is the Javascript Q Library (JSQL) wiki page. This isn't much here yet but the glossary has been started, which you can find on the menu. 
