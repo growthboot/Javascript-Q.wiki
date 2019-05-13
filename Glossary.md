@@ -9,3 +9,5 @@ When you first call the library you call the handle with usually with a $(). Thi
 A selection is the current data or objects loaded within the JSQL framework.
 ## Handle
 The handle is the current query reference object that is used to do stuff within the JSQL framework.
+
+`var THIS_IS_THE_HANDLE = $("<div>");`
