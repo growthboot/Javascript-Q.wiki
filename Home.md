@@ -8,8 +8,7 @@ For anyone who has used the library JQuery before they will find many similariti
 Since 2014 the W3C recommended the adoption of HTML5 into all browsers. Since then the web has changed to be a lot more user friendly. In pre-HTML5 days a library like JQuery was life a saver because it solved major issues that existed in JavaScript as well as solving major cross browser issues and old IE fixes. These issues no longer exist and the number of devices that are in use today that actively browse the web using pre-HTML5 browsers has diminished to an insignificant market share.
 
 ## The need
-Given that the HTML5 browsers are so popular now it is likely no longer for most websites need to support very old browsers anymore. 
-The are two direct consequences to providing so much support including:
+Given that HTML5 browsers are so popular now, it is likely no longer necessary for most websites to support very old browsers anymore and developers are no longer trying to. So there are two direct consequences to providing so much unnecessary legacy JavaScript support:
 1) Extra file weight (bandwidth usage, transfer time, memory usage)
 2) Lower performance (extra logic needed to do things)
 This is all confounded by the fact that most websites today are either fully dependent on HTML5 in more ways than just JavaScript so no matter what the website or app wouldn't work and even if they didn't web developers are usually not testing on technology that is pre-HTML5 anyway.
