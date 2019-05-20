@@ -31,4 +31,5 @@ And more...
 - If there is an improvement to the library falls too far out of scope of the purpose and principles of the library, consider adding that new functionality as a plugin.
 - Don't go shorthand crazy, while our goal is to save space, we don't need to go overboard and make things unreadable.
 - Try to eliminate redundant code. There's no need to have two functions that do almost the exact same thing. Make one function the alpha and have the other that are similar call the alpha with the required params.
-- Try to employ the highest performance coee without sacrificing any of the other principles of the library.
+- Try to employ the highest performance code without sacrificing any of the other principles of the library.
+- Never duplicate functions for shorthands.
