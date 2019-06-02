@@ -13,4 +13,4 @@ The handle is the current query reference object that is used to do stuff within
 ## Shorthand
 Kind of like a computer shortcut, a shorthand is another name for a method that does that same thing but is shorter.
 ## Autobind
-A large list of functions that can be used with that either bind or trigger events without use of the `bind` or `on` function. Example: `$(...).click(function () {...});`
+A large list of functions that can be used to bind or trigger events without use of the `bind`, `on`, or `trigger` methods. Example: `$(...).click(function () {...});`
