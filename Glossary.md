@@ -12,5 +12,5 @@ The handle is the current query reference object that is used to do stuff within
 `var THIS_IS_THE_HANDLE = $("<div>");`
 ## Shorthand
 Kind of like a computer shortcut, a shorthand is another name for a method that does that same thing but is shorter.
-## Autobind or autobound
+## Autobind
 A large list of functions that can be used with that either bind or trigger events without use of the `bind` or `on` function. Example: `$(...).click(function () {...});`
